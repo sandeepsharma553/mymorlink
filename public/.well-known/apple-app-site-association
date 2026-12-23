@@ -1,1 +1,44 @@
-{"applinks":{"apps":[],"details":[{"appID":"C2B2NYKR5Y.org.reactjs.native.example.MyMor","paths":["NOT /__/auth/action/","NOT /__/auth/handler/","NOT /_/*","/*"]},{"appID":"C2B2NYKR5Y.org.reactjs.native.example.MyMorOps","paths":["NOT /__/auth/action/","NOT /__/auth/handler/","NOT /_/*","/*"]}]}}
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": [
+          "C2B2NYKR5Y.org.reactjs.native.example.MyMor"
+        ],
+        "components": [
+          {
+            "/": "/post/*",
+            "comment": "shared post -> its group's or shop's feed"
+          },
+          {
+            "/": "/group/*",
+            "comment": "group / club page"
+          },
+          {
+            "/": "/event/*",
+            "comment": "public or group event"
+          },
+          {
+            "/": "/invite",
+            "comment": "invite?g=&t= (what createInvite hands out)"
+          },
+          {
+            "/": "/invite/*",
+            "comment": "invite/{gid}/{token}, invite/{token}"
+          }
+        ]
+      },
+      {
+        "appID": "C2B2NYKR5Y.org.reactjs.native.example.MyMor",
+        "paths": [
+          "/post/*",
+          "/group/*",
+          "/event/*",
+          "/invite",
+          "/invite/*"
+        ]
+      }
+    ]
+  }
+}
